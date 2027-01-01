@@ -1,0 +1,16 @@
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Dependências e builds
+node_modules/
+dist/
+build/
+
+# Relatórios locais de auditoria
+AUDITORIA.local.md
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
