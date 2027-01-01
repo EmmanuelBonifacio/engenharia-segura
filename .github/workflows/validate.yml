@@ -12,4 +12,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run structure validation
-        run: bash scripts/validate-repo.sh
+        run: bash scripts/validate.yml
