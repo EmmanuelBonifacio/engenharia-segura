@@ -1,6 +1,6 @@
 # Engenharia Segura — Framework de Auditoria, Fundamentos e Fluxo Multi-Agente
 
-Repositório profissional e modular criado para padronizar **auditorias de segurança**, **fundamentos de engenharia de software**, **prompts de execução segura**, **templates arquiteturais** e **automação de workspaces com Git Worktrees** em projetos desenvolvidos com agentes de IA (**Claude Code**, **Gemini** e **Codex**).
+Repositório modular criado para padronizar **auditorias de segurança**, **fundamentos de engenharia de software**, **prompts de execução segura**, **templates arquiteturais** e **automação de workspaces com Git Worktrees** em projetos desenvolvidos com agentes de IA (**Claude Code**, **Gemini** e **Codex**).
 
 ## Estrutura do Repositório
 
